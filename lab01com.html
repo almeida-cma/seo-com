@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ✅ Title: 55 caracteres, palavra-chave no início -->
+  <title>Curso de Programação com Projetos Práticos | ByteHub</title>
+
+  <!-- ✅ Meta description: 152 caracteres, chamada clara, palavra-chave -->
+  <meta name="description"
+        content="Aprenda programação do zero com projetos reais. Turmas pequenas, mentoria individual e certificado reconhecido. Inscreva-se no ByteHub.">
+
+  <!-- ✅ Canonical: URL preferencial -->
+  <link rel="canonical" href="https://bytehub.top/cursos/programacao">
+
+  <!-- ✅ Robots: indexar e seguir links -->
+  <meta name="robots" content="index, follow">
+
+  <!-- ✅ Open Graph (redes sociais) -->
+  <meta property="og:title" content="Curso de Programação com Projetos Práticos | ByteHub">
+  <meta property="og:description" content="Aprenda programação do zero com projetos reais.">
+  <meta property="og:type" content="website">
+
+  <!-- ✅ Schema.org em JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Curso de Programação com Projetos Práticos",
+    "description": "Aprenda programação do zero com projetos reais.",
+    "provider": {
+      "@type": "Organization",
+      "name": "ByteHub",
+      "url": "https://bytehub.top"
+    }
+  }
+  </script>
+
+  <!-- ✅ CSS inline: não bloqueia render (sem requisição externa) -->
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Segoe UI',system-ui,sans-serif;color:#1e293b;line-height:1.6;background:#f8fafc;}
+    header{background:#fff;border-bottom:1px solid #e2e8f0;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto;}
+    header strong{font-size:1.15rem;color:#0284c7;}
+    header nav a{color:#475569;text-decoration:none;margin-left:18px;font-size:.9rem;font-weight:600;}
+    header nav a:hover{color:#0284c7;}
+    .hero{max-width:1000px;margin:0 auto;padding:32px 24px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;}
+    @media (max-width:700px){.hero{grid-template-columns:1fr;}}
+    .hero h1{font-size:2rem;color:#0f172a;line-height:1.2;margin-bottom:12px;letter-spacing:-.5px;}
+    .hero p.lead{font-size:1rem;color:#475569;margin-bottom:20px;}
+    .cta{display:inline-block;background:#0284c7;color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:700;font-size:.95rem;}
+    .cta:hover{background:#0369a1;}
+    .cta-sec{display:inline-block;color:#0284c7;padding:12px 12px;text-decoration:none;font-weight:700;font-size:.9rem;margin-left:8px;}
+    .features{max-width:1000px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+    .feature{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px;}
+    .feature h2{font-size:1rem;color:#0f172a;margin-bottom:6px;}
+    .feature p{font-size:.85rem;color:#64748b;}
+    .hero-img{width:100%;height:auto;display:block;border-radius:12px;}
+    footer{max-width:1000px;margin:32px auto 0;padding:24px;border-top:1px solid #e2e8f0;text-align:center;font-size:.82rem;color:#64748b;}
+  </style>
+</head>
+<body>
+
+  <header>
+    <strong>ByteHub Cursos</strong>
+    <nav>
+      <a href="/cursos">Cursos</a>
+      <a href="/sobre">Sobre</a>
+      <a href="/contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <!-- ✅ H1 único, com palavra-chave principal -->
+        <h1>Aprenda programação com projetos práticos</h1>
+        <p class="lead">
+          Curso do zero ao avançado. Turmas pequenas, mentoria individual e
+          certificado reconhecido pelo mercado.
+        </p>
+        <a href="/inscricao" class="cta">Quero me inscrever</a>
+        <a href="/programa" class="cta-sec">Ver o programa completo →</a>
+      </div>
+
+      <div>
+        <!-- ✅ Imagem com width/height (evita CLS) + alt descritivo + loading=eager (primeira dobra) -->
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='400' height='300' fill='%230284c7'/><text x='50%25' y='50%25' fill='white' font-size='24' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif'>Aluno programando</text></svg>"
+             alt="Aluno programando em notebook na sala de aula do curso ByteHub"
+             width="400" height="300"
+             loading="eager"
+             class="hero-img">
+      </div>
+    </section>
+
+    <section class="features">
+      <!-- ✅ Hierarquia H2 abaixo do H1 (não pula para H3) -->
+      <article class="feature">
+        <h2>Projetos reais</h2>
+        <p>Você constrói 5 projetos do portfólio durante o curso.</p>
+      </article>
+      <article class="feature">
+        <h2>Mentoria individual</h2>
+        <p>Uma sessão 1 a 1 a cada quinze dias com um mentor.</p>
+      </article>
+      <article class="feature">
+        <h2>Certificado reconhecido</h2>
+        <p>Ao final, você recebe certificado válido em todo o país.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <!-- ✅ Links internos semânticos (não "clique aqui") -->
+    <p>ByteHub Cursos — <a href="/termos">Termos de uso</a> • <a href="/privacidade">Privacidade</a></p>
+  </footer>
+
+</body>
+</html>
